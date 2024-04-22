@@ -12,7 +12,8 @@ EEprom content
 --
 
 
-_control register_   
+_control register_
+
 - 0x00 = 0x0D ( if changed to 0x0c all eeprom-contend is set to default values)
 - 0x01 = MASTER group register ( register@ value + 0x08 is read as group )
 - 0x02 = 
@@ -23,9 +24,11 @@ _control register_
 - 0x07 =
 
 _group register_
+
 - 0x08 - 0x0f = group register 0 - 7
 
 _custom color register_
+
 colorValue = RX*4, checksum = (sum of colorValues) & 0xff 
 
 - 0x10 : custom color 0x0 green 
@@ -50,6 +53,7 @@ colorValue = RX*4, checksum = (sum of colorValues) & 0xff
 - 0x4C - 0x4F : custom color 0xF (G,R,B,sum)
 
 _eeprom Mode_
+
 - 0x50 - eeprom Mode: green    RX value << 2
 - 0x51 - eeprom Mode: red      RX value << 2
 - 0x52 - eeprom Mode: blue     RX value << 2
