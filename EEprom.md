@@ -8,6 +8,8 @@ there is a small sot23-5 EEprom on board marked as U2. It shares serial clock li
    + compare with write value
    + if not equal: write position
 
+  + @startup the MCU reads back few values from eeprom @addresses 00, 03, 02, 01, 04
+
 EEprom content
 --
 
