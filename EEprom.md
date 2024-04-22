@@ -31,10 +31,10 @@ _custom color register_
 
 colorValue = RX*4, checksum = (sum of colorValues) & 0xff 
 
-- 0x10 : custom color 0x0 green 
-- 0x11 : custom color 0x0 red   
-- 0x12 : custom color 0x0 blue  
-- 0x13 : custom color 0x0 checksum (green + red + blue) & 0xff 
+- 0x10 : custom color 0x0 green
+- 0x11 : custom color 0x0 red
+- 0x12 : custom color 0x0 blue
+- 0x13 : custom color 0x0 checksum (green + red + blue) & 0xff
 
 - 0x14 - 0x17 : custom color 0x1 (G,R,B,sum)
 - 0x18 - 0x1B : custom color 0x2 (G,R,B,sum)
