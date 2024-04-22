@@ -1,4 +1,4 @@
-# each [encodet](https://github.com/sueppchen/PixMob_waveband/wiki/6b8b-line-code) message:
+# each [encoded](https://github.com/sueppchen/PixMob_waveband/wiki/6b8b-line-code) message:
  - consists of 90 bit
   - 18 bit preamble  ( 10101010 10101010 01 )
   - 8 bit checksum A
