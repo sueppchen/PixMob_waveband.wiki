@@ -1,4 +1,4 @@
-#basic pin mapping:
+# basic pin mapping:
  - Arduino GND --> CC1101 GND
  - 3.3V --> CC1101 3.3V input (my levelshifter does provide 3.3V power)
 
