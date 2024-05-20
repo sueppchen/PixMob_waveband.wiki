@@ -8,7 +8,7 @@ there is a small sot23-5 EEprom on board marked as U2. It shares serial clock li
    + compare with write value
    + if not equal: write position
 
-  + @startup the MCU reads back few values from eeprom @addresses 00, 03, 02, 01, 04, group (depends on value in 0x01)
+  + @startup the MCU reads back control registers from eeprom @addresses 00, 03, 02, MGR + GR, MODE
 
 EEprom content
 --
@@ -17,17 +17,17 @@ EEprom content
 _control register_
 
 - 0x00 = 0x0D ( if changed to 0x0c all eeprom-contend is set to default values)
-- 0x01 = MASTER group register ( register@ value + 0x08 is read as group )
+- 0x01 = MGR master group register ( register@ value + 0x08 = GR group register )
 - 0x02 = some unknown attack/hold/release value ... editable 0, 2, 6, 12, 30, 60, 150, 240  (0x00, 0x02, 0x06, 0x0c, 0x1e, 0x3c, 0x96, 0xf0)
 - 0x03 = some unknown value ... editable 0x00 - 0xff
-- 0x04 = 0x00 RX-mode / 0x11 eeprom-mode
+- 0x04 = MODE 0x00 RX-mode / 0x11 eeprom-mode
 - 0x05 =
 - 0x06 =
 - 0x07 =
 
 _group register_
 
-- 0x08 - 0x0f = group register 0 - 7
+- 0x08 - 0x0f = GR group register 0 - 7
 
 _custom color register_
 
