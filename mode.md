@@ -59,8 +59,10 @@
 ## write modes:
  - mode = 0x0f: EEprom-write-mode
  - byte order is: < mode, b1, b2, b3, b4, subMode, ?group >
-      * subMode = 0x00: write Color to EEprom b1=green, b2=red, b3=blue, b4=memory-location(0x00 - 0x0f)
-      * subMode = 0x00: set background-color: b1=green, b2=red, b3=blue, b4 > 0x10
+      * subMode = 0x00: write and show Color to EEprom: b1=green, b2=red, b3=blue, b4= 00[memory-location 0x0 - 0xf]
+      * subMode = 0x00:  set and show background-color: b1=green, b2=red, b3=blue, b4= 01????
+      * subMode = 0x00: silent write Color to EEprom: b1=green, b2=red, b3=blue, b4= 10[memory-location 0x0 - 0xf] (silent, not stopping current play)
+      * subMode = 0x00: silent  set background-color: b1=green, b2=red, b3=blue, b4= 11???? (silent, not stopping current play)
       * subMode = 0x01: write master-group: b1=rrGGGG, b2=BBBBRR, b3=masterGroup, b4={ignored} (rr is LSB, RR is MSB)
       * subMode = 0x02: write group-register: b1=rrGGGG, b2=BBBBRR, b3=register number(0-7), b4=register Value(0-31) (rr is LSB, RR is MSB)
       * subMode = 0x07: write eeprom byte 0x02: b1-b3 = {ignored}, b4= ???XXX (Attack/release/hold value 0-7) internal translated to 0 - 240 
