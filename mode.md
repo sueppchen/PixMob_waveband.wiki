@@ -63,7 +63,9 @@
       * subMode = 0x00: set background-color: b1=green, b2=red, b3=blue, b4 > 0x10
       * subMode = 0x01: write master-group: b1=rrGGGG, b2=BBBBRR, b3=masterGroup, b4={ignored} (rr is LSB, RR is MSB)
       * subMode = 0x02: write group-register: b1=rrGGGG, b2=BBBBRR, b3=register number(0-7), b4=register Value(0-31) (rr is LSB, RR is MSB)
-
+      * subMode = 0x07: write eeprom byte 0x02: b1-b3 = {ignored}, b4= ???XXX (Attack/release/hold value 0-7) internal translated to 0 - 240 
+      * submode = 0x08: write eeprom byte 0x03: b1/b2 = {ignored}, b3= ????YY, b4=XXXXXX --> write 0bYYXXXXXX 
+      * submode = 0x0f: reset eeprom bytes 0x02 and 0x03 to value 0x00: b1-b4 = {ignored},
 
 
 ## timing:
