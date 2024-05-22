@@ -45,10 +45,10 @@
       * byte 1.1 = start.1
       * byte 1.2 = start.2
       * byte 1.3 = start.3
-      * byte 1.4 = end.4
-      * byte 1.5 = end.5
-      * byte 2.0 = end.6
-      * byte 2.1 = end.7
+      * byte 1.4 = end.0
+      * byte 1.5 = end.1
+      * byte 2.0 = end.2
+      * byte 2.1 = end.3
  
 ### mode = 0x12:
  - combination of mode = 0x10 and mode = 0x02
