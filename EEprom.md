@@ -16,10 +16,10 @@ EEprom content
 
 _control register_
 
-- 0x00 = 0x0D ( if changed to 0x0c all eeprom-contend is set to default values)
+- 0x00 = Version specific to firmware = 0x01 + firmware version 0x0D ( if changed all eeprom - content is set to default values)
 - 0x01 = MGR master group register ( register@ value + 0x08 = GR group register )
-- 0x02 = some unknown attack/hold/release value ... editable 0, 2, 6, 12, 30, 60, 150, 240  (0x00, 0x02, 0x06, 0x0c, 0x1e, 0x3c, 0x96, 0xf0)
-- 0x03 = some unknown value ... editable 0x00 - 0xff
+- 0x02 = repeat_delay 0..7 --> 0, 2, 6, 12, 30, 60, 150, 240 ms - delay time between repetitions of an effect
+- 0x03 = repeat_count 0x00 - 0xff
 - 0x04 = MODE 0x00 RX-mode / 0x11 eeprom-mode
 - 0x05 =
 - 0x06 =
